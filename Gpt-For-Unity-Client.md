@@ -30,7 +30,7 @@ Note: The Playground UI does not work with the HTTP protocol type. To use HTTP, 
 | ----------- | ----------- |
 | AiApi      | Directly call an AI API service's endpoints. WARNING: Only use in production if you know what you're doing! |
 | UnityCloud   | Makes calls to custom Unity Cloud Service endpoints you have created.      |
-| OobaUi      | Interacts with Oobabooga's Text Generation Web UI on the user's local machine. (Default API Only)       |
+| OobaUi      | Interacts with Oobabooga's Text Generation Web UI on the user's local machine.       |
 | KoboldAi   | Interacts with Kobold AI's API on the user's local machine.        |
 
 Note: To launch the local Ai services automatically, locate their Start.bat files using the search browser bar on the Login screen
