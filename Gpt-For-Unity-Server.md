@@ -1,3 +1,7 @@
+# Installation
+Download the `GptForUnityServer.zip` and extract the file from the releases page inside of your Unity project's directory. (It should sit next to the Assets and Libary folder). The GptUnityClient can then start the server at runtime and populate it with information dynamically.
+
+Alternatively, you can download the source code zip file and run the `DevServer.csproj` from Visual Studio and connect to it from the Unity Client with the Debug Buttons
 
 # How to use the Gpt For Unity Client
 Open up the example GptPlayground scene. The menu has a login page and a playground interface similar to the Chat Gpt Playground. On the login screen, there are two sources of information that must be selected before running an instance.
