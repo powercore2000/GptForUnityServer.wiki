@@ -90,10 +90,6 @@ For production use of Cloud Ai's, I recommend using the UnityCloudCode service t
 
 These variables can be automatically populated by the GptUnityClient through the server's startup `args[2].` 
 
-# SharedLibrary Classes with Unity
-
-The `SharedLibrary.csproj` contains the classes and models that can be shared between this server and the GptUnityClient. This makes data conversion and translation easier between your choice of AI Service and Unity. To keep the library in sync between Unity and the server, it's recommended to use the `SharedLibrary.csproj` inside the GptUnityClient and reference that file inside the GptUnityServer solution file.
-
 
 # Prompt Construction
 
@@ -103,6 +99,13 @@ The GptForUnityClient has two ways of building its prompts for interaction with 
 | ----------- | ----------- |
 | File      | Load both parameter settings and character/prompt info from json files under the settings button       |
 | Ui   | Build the character/prompt information and parameter settings from the UI options in the GptPlayground scene    |
+
+
+
+# SharedLibrary Classes with Unity
+
+The `SharedLibrary.csproj` contains the classes and models that can be shared between this server and the GptUnityClient. This makes data conversion and translation easier between your choice of AI Service and Unity. To keep the library in sync between Unity and the server, it's recommended to use the `SharedLibrary.csproj` inside the GptUnityClient and reference that file inside the GptUnityServer solution file.
+
 
 
 
