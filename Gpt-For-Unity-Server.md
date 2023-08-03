@@ -1,6 +1,6 @@
 # Installation
 
-Download the `GptForUnityServer.zip` and extract the file from the releases page inside of your Unity project's directory. (It should sit next to the Assets and Libary folder). The GptUnityClient can then start the server at runtime and populate it with information dynamically.
+Download the `GptForUnityServer.zip` and extract the file from the releases page inside your Unity project's directory. (It should sit next to the Assets and Libary folder). The GptUnityClient can then start the server at runtime and populate it with information dynamically.
 
 Alternatively, you can download the `Source Code.zip` file and run the `DevServer.csproj` from Visual Studio and connect to it from the Unity Client with the Debug Buttons. All configuration information is populated by the `appsettings.json` file.
 
@@ -97,7 +97,7 @@ The GptForUnityClient has two ways of building its prompts for interaction with 
 
 | Prompt Construction Type    | Description |
 | ----------- | ----------- |
-| File      | Load both parameter settings and character/prompt info from json files under the settings button       |
+| File      | Load both parameter settings and character/prompt info from JSON files under the settings button       |
 | Ui   | Build the character/prompt information and parameter settings from the UI options in the GptPlayground scene    |
 
 
