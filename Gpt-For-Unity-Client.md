@@ -2,6 +2,10 @@
 
 Download the `GptForUnityClient.unitypackadge` and add that to your unity project. Be sure to also download the [Newtonsoft Packadge](https://github.com/jilleJr/Newtonsoft.Json-for-Unity/wiki/Install-official-via-UPM) as a prerequisite. 
 
+Download the `GptForUnityServer.zip` and extract the file from the releases page inside your Unity project's directory. (It should sit next to the Assets and Libary folder). The GptUnityClient can then start the server at runtime and populate it with information dynamically. To toggle this feature, go to the `ClientServerManager` game object in the GptPlayground scene and change the `Disable Auto Inference Start` boolean.
+
+# How to use the Gpt For Unity Client
+
 Load up the `GptPlayground.unity` Scene
 
 Use the  Bat File Search bar if using local AI's to select the `Start.bat` file of your chosen local Ai service (OobaUi or KooboldAi)
@@ -11,8 +15,6 @@ Select your desired Protocol, Service Type, and Prompt Construction
 Hit Login and access the playground!
 
 The server is a Visual Studio project that can be launched independently from Unity for testing, and all configuration information is populated by the `appsettings.json` file.
-
-# How to use the Gpt For Unity Client
 
 ## Protocols
 
