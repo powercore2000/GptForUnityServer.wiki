@@ -23,7 +23,6 @@ You must select the protocol the client uses to talk to the server. The options 
 - UDP
 - HTTP
 
-Note: The Playground UI does not work with the HTTP protocol type. To use HTTP, you need to create UnityWebRequest that talks to the server and develops a custom solution. An example can be found in the `[GptToUnity]HttpUnityClient.assetpackage`.
 
 ## Services
 | Service Type     | Description |
